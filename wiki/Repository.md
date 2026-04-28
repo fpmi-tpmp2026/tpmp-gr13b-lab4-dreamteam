@@ -8,7 +8,7 @@
 
 ## Второй репозиторий (код)
 
-- **URL:** (добавить ссылку на второй репозиторий)
+- **URL:** https://github.com/anichkay-yyy/lab4pkg
 - **Назначение:** исходный код, тесты, CI/CD
 - **Содержит:** src/, includes/, tests/, sql/, Makefile, .github/workflows/
 

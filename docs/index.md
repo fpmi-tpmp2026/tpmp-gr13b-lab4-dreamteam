@@ -30,7 +30,7 @@ title: Парфюмерный базар
 ## Репозитории
 
 - [Репозиторий документации](https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-dreamteam)
-- Репозиторий кода: (добавить ссылку)
+- [Репозиторий кода](https://github.com/anichkay-yyy/lab4pkg)
 
 ## Курс GitHub Pages
 

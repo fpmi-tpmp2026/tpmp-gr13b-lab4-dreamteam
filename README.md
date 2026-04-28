@@ -6,6 +6,11 @@
 
 Реализовано в рамках лабораторной работы №4 по дисциплине "Технологии программирования для мобильных приложений".
 
+## Repositories
+
+- Документация и управление проектом: https://github.com/fpmi-tpmp2026/tpmp-gr13b-lab4-dreamteam
+- Код проекта: https://github.com/anichkay-yyy/lab4pkg
+
 ## Installation
 
 1. Клонируйте репозиторий:
@@ -73,3 +78,5 @@ make coverage    # генерация отчета о покрытии кода
 ## Contributing
 
 Команда dreamteam, группа ГР13Б.
+
+Участники проекта: Давидовская Мария Ивановна (`maryiad`), Семён Шиловский (`semen-shilovski`), Воронович Александр Александрович (`anichkay-yyy`), `Nitroxt5`, Aleksey Zubel (`Leshenka1`), `DariaKvasha`.
