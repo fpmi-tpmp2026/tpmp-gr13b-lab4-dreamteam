@@ -79,4 +79,4 @@ make coverage    # генерация отчета о покрытии кода
 
 Команда dreamteam, группа ГР13Б.
 
-Участники проекта: Давидовская Мария Ивановна (`maryiad`), Семён Шиловский (`semen-shilovski`), Воронович Александр Александрович (`anichkay-yyy`), `Nitroxt5`, Aleksey Zubel (`Leshenka1`), `DariaKvasha`.
+Участники проекта: Давидовская Мария Ивановна (`maryiad`), Семён Шиловский (`semen-shilovski`), Воронович Александр Александрович (`anichkay-yyy`), `Nitroxt5`, Aleksey Zubel (`Leshenka1`), `DariaKvasha`, Мицук Владислав (`VladislavMitsuk`).
